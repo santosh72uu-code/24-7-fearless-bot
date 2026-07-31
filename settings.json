@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "fearless_menace_fm.aternos.me",
+    "port": 57745,
     "version": "1.20.1",
     "try-creative": false
   },
